@@ -63,5 +63,6 @@
     include "sections/09_feature_extraction.typ",
     include "sections/10_classification.typ",
     include "sections/11_local_features.typ",
+    include "sections/12_image_formation.typ",
   )
 ]
